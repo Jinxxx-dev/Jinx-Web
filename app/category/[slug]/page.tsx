@@ -19,7 +19,7 @@ export default function CategoryPage() {
         <div className="pt-32 pb-16 px-4">
           <div className="max-w-7xl mx-auto text-center">
             <h1 className="text-5xl font-bold mb-4">Category Not Found</h1>
-            <p className="text-gray-600">The category you're looking for doesn't exist.</p>
+            <p className="text-gray-600">The category you&apos;re looking for doesn&apos;t exist.</p>
           </div>
         </div>
         <Footer />
